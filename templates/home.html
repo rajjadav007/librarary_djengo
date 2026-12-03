@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="home-card">
+    <h1>Welcome to the Library Management Database System</h1>
+    <a class="btn" href="{% url 'add_student' %}">Add Student</a>
+    <a class="btn btn-outline" href="{% url 'student_list' %}">View Students</a>
+</div>
+{% endblock %}
